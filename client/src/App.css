@@ -1,0 +1,47 @@
+.navbar-container {
+  width: 100vw;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 1rem;
+}
+.nav-logo {
+  height: 40px;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+}
+.menu-icon {
+  font-size: 2rem;
+  color: #04a9f3;
+}
+
+.nav-menu-items-container {
+  height: calc(100vh - 55px) !important;
+  background: #04a9f3;
+  color: white;
+
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 240px;
+  display: none;
+}
+
+.nav-item {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  width: 100%;
+  cursor: pointer;
+}
+.nav-item:hover {
+  background: #077eb5;
+}
+.show {
+  display: flex;
+  flex-direction: column;
+}
